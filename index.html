@@ -1,35 +1,77 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Home</title>
-</head>
-<body style="font-family: Arial; background-color: lightblue;">
+    <title>My Restaurant</title>
 
-<header style="background:black; color:white; padding:15px;">
-    <h1>My Website</h1>
+    <!-- Internal CSS -->
+    <style>
+        * {
+            font-family: Arial;
+        }
+
+        header {
+            text-align: center;
+            background-color: blue;
+            color: white;
+            padding: 10px;
+        }
+
+        #logo {
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            color: red;
+        }
+
+        .offer {
+            color: green;
+            font-style: italic;
+        }
+
+        footer {
+            background-color: hsl(200, 50%, 50%);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1 id="logo">My Restaurant</h1>
 </header>
 
-<nav style="background:gray; padding:10px;">
-    <a href="index.html" style="margin:10px;">Home</a>
-    <a href="about.html" style="margin:10px;">About</a>
-    <a href="services.html" style="margin:10px;">Services</a>
-    <a href="contact.html" style="margin:10px;">Contact</a>
+<nav>
+    <!-- Unordered list -->
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+    </ul>
 </nav>
 
 <main>
-    <h2>Welcome</h2>
-    <p>This is my first website.</p>
+    <div>
+        <h2 style="color: purple;">Welcome</h2> <!-- Inline CSS -->
+        <p class="offer">Special Offer: Free drink!</p>
+    </div>
 
-    <h3>Our Features</h3>
-    <ul>
-        <li>Good design</li>
-        <li>Fast</li>
-        <li>Easy</li>
-    </ul>
+    <!-- Ordered list -->
+    <div>
+        <h3>Top 3 Foods</h3>
+        <ol>
+            <li>baasto</li>
+            <li>canjeero</li>
+            <li>bariis</li>
+        </ol>
+    </div>
 </main>
 
-<footer style="background:black; color:white; text-align:center; padding:10px;">
-    <p>© 2026 My Website</p>
+<footer>
+    <p>© 2026 My Restaurant</p>
 </footer>
 
 </body>
